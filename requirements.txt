@@ -1,0 +1,5 @@
+# CNINFO scripts
+requests>=2.28.0
+
+# Baostock structured / full-day probe
+baostock>=0.8.8

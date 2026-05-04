@@ -1,0 +1,14 @@
+# Generated outputs (run scripts to recreate)
+data/cninfo_probe/*.json
+!data/cninfo_probe/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
